@@ -45,6 +45,8 @@ export const translations = {
     transactionsDeleted: "Transactions deleted successfully",
     fetchFailed: "Failed to fetch transactions",
     dashboard: "Dashboard",
+    transactionForm: "Transaction Form"
+
   },
 
   bn: {
@@ -92,6 +94,7 @@ export const translations = {
     transactionsDeleted: "লেনদেন সফলভাবে মুছে ফেলা হয়েছে" ,
     fetchFailed: "লেনদেন আনা যায়নি",
      dashboard: "ড্যাশবোর্ড",
+     transactionForm: "লেনদেন ফর্ম"
   },
 
   zh: {
@@ -139,5 +142,6 @@ export const translations = {
     transactionsDeleted: "交易已成功删除" ,
     fetchFailed: "获取交易失败" ,
     dashboard: "仪表板",
+    transactionForm: "交易表单"
   }
 };
